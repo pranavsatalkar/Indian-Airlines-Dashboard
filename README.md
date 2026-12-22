@@ -6,7 +6,7 @@ The **Indian Airlines Dashboard** is an interactive Power BI project that analyz
 
 ## Dashboard Preview
 
-![Indian Airlines Dashboard](dashboard_overview.png)
+![Indian Airlines Dashboard](Indian_Airlines_Dashboard_overview.png)
 
 The dashboard provides an overview of airline performance through interactive visualizations and key metrics.
 
