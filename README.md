@@ -39,8 +39,7 @@ Indian-Airlines-Dashboard/
 │
 ├── README.md
 ├── Indian_Airlines_Dashboard.pbix
-└── Screenshots/
-    └── dashboard_overview.png
+└── dashboard_overview.png
 ```
 
 ## Learning & Development
